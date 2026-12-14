@@ -15,11 +15,11 @@ I'm a legal professional with experience across transactional practice, legal re
 
 I'm building out this portfolio with original, shareable examples of:
 
-- **The Nothing Embrace:** An AI-assisted website concept and prototype, including iterative design and content development.
+- **[The Nothing Embrace](https://github.com/lohart7/the-nothing-embrace)** — A design case study exploring how two different invitations help visitors explore a low-pressure community.
 - **Legal AI Job Watch:** A case study in designing an AI-assisted research workflow with eligibility filters, application verification, and selective notifications.
 - **Legal AI Evaluation Framework:** A planned original sample project demonstrating contract-analysis rubrics and evaluation methodology.
 
-I'll link to project repositories as they're ready. These are personal portfolio projects, not employer or client materials.
+These are personal portfolio projects, not employer or client materials.
 
 ### Background
 
