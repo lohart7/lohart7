@@ -16,7 +16,7 @@ I'm a legal professional with experience across transactional practice, legal re
 I'm building out this portfolio with original, shareable examples of:
 
 - **[The Nothing Embrace](https://github.com/lohart7/the-nothing-embrace)** — A design case study exploring how two different invitations help visitors explore a low-pressure community.
-- **Legal AI Job Watch:** A case study in designing an AI-assisted research workflow with eligibility filters, application verification, and selective notifications.
+- **[Legal AI Job Watch](https://github.com/lohart7/legal-ai-job-watch)** — How I decide when a job lead merits an alert, with a research prompt and 21 fictional scenarios tested in Python.
 - **Legal AI Evaluation Framework:** A planned original sample project demonstrating contract-analysis rubrics and evaluation methodology.
 
 These are personal portfolio projects, not employer or client materials.
